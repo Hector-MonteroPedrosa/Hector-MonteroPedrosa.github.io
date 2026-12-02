@@ -4,11 +4,13 @@
   Each project:
     cat       "ue" (Unreal) | "unity" (Unity) | "other"
     title, summary, tags
+    contribution  optional description of your work, shown below the summary.
     cover     path to the cover image, e.g. "images/my-game.png". Use 16:9, around 1280x720.
               Leave it out and the card shows a node sketch instead.
     url       page of the game (itch.io, Steam, GitHub, YouTube...). The cover and a button open it.
               Leave it out and the button is hidden.
-    button    optional text for the button. Default: "View game".
+    button       optional text for the project link. Default: "View game".
+    videoButton  optional text for the video button. Default: "Watch video".
     color     optional card color, any CSS color: "#7C3AED", "rebeccapurple", "rgb(124 58 237)".
               Leave it out and the color depends on cat.
     engine, role, year   optional, each one is hidden when empty.
@@ -22,9 +24,12 @@ window.SITE = {
       cat: "ue",
       title: "AlcheMess",
       summary: "Online multiplayer potion-making game in the style of Overcooked, built with Blueprints in Unreal Engine 5.6",
+      contribution: "I implemented all gameplay mechanics and UI functionality in Unreal Engine 5.6 using Blueprints.",
       cover: "src/AlcheMess_Cover.jpg",
       url: "https://store.steampowered.com/app/4772620/AlcheMess/",
       video: "https://youtu.be/36Okbfn41H0",
+      button: "View on Steam",
+      videoButton: "Watch teaser",
       color: "#7C3AED",
       engine: "Unreal Engine 5.6",
       role: "Gameplay Programmer",
@@ -37,6 +42,7 @@ window.SITE = {
       title: "One of Us",
       placeholder: false,
       summary: "Story based game, where you have to investigate who was infected by a virus.",
+      contribution: "I contributed to gameplay programming and 3D modeling as part of the Unity project team.",
       cover: "src/OneOfUs_Cover.png",
       url: "https://hector-montero.itch.io/one-of-us",
       video: "https://youtu.be/5bY9gXaflmE",
@@ -50,6 +56,7 @@ window.SITE = {
       title: "PolyGuess",
       placeholder: false,
       summary: "Web multiplayer game where you guess what your friends are 3D modeling in real time",
+      contribution: "I worked on gameplay and the 3D modeling tools players use in the browser.",
       cover: "src/PolyGuess_Cover.png",
       url: "https://hector-montero.itch.io/polyguess",
       video: "https://youtu.be/yZmL89JO3Zk",
@@ -65,6 +72,7 @@ window.SITE = {
       title: "My Board My Rules",
       placeholder: false,
       summary: "Roguelike bullet hell with Upgrades and Debuffs",
+      contribution: "I shared gameplay programming duties and contributed 3D models during La Gameja 2026.",
       cover: "src/MBMR_Cover.png",
       url: "https://hector-montero.itch.io/myboardmyrules",
       video: "https://youtu.be/EVCZJzrrNWk",
